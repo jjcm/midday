@@ -481,8 +481,7 @@ export function StartPage() {
                         ? "scale(1)"
                         : "scale(1.02)",
                     }}
-                    priority
-                    fetchPriority="high"
+                    loading="eager"
                     onLoad={() => setIsDashboardLightLoaded(true)}
                   />
                   <Image
@@ -499,8 +498,7 @@ export function StartPage() {
                         ? "scale(1)"
                         : "scale(1.02)",
                     }}
-                    priority
-                    fetchPriority="high"
+                    loading="eager"
                     onLoad={() => setIsDashboardDarkLoaded(true)}
                   />
                 </div>

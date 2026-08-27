@@ -113,6 +113,8 @@ export function AppLogo({ appId, logoUrl, className }: AppLogoProps) {
         <img
           src={logoUrl}
           alt={appId}
+          loading="lazy"
+          decoding="async"
           className="w-full h-full object-contain"
         />
       </div>
